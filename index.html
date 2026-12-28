@@ -115,7 +115,7 @@ html:not(.js) .sms-stage{position:relative}
 .sms-progress i{width:34px;height:3px;border-radius:99px;background:rgba(232,201,145,.28);overflow:hidden;position:relative}
 .sms-progress i::after{content:"";position:absolute;inset:0;background:var(--gold-claro);transform:scaleX(var(--fill,0));transform-origin:left}
 .phone-wrap{position:absolute;right:9vw;top:50%;transform:translateY(-50%);z-index:4;will-change:transform}
-.phone{width:min(370px,34vw);aspect-ratio:9/19.2;max-height:82svh;background:#12030a;border:1px solid rgba(232,201,145,.55);border-radius:44px;padding:14px;box-shadow:0 60px 120px rgba(0,0,0,.55),0 0 0 8px rgba(255,255,255,.04),0 0 90px rgba(201,162,92,.22);transform:rotate(2deg)}
+.phone{width:min(370px,34vw,38.4svh);aspect-ratio:9/19.2;background:#12030a;border:1px solid rgba(232,201,145,.55);border-radius:44px;padding:14px;box-shadow:0 60px 120px rgba(0,0,0,.55),0 0 0 8px rgba(255,255,255,.04),0 0 90px rgba(201,162,92,.22);transform:rotate(2deg)}
 .phone-screen{height:100%;border-radius:34px;overflow:hidden;background:linear-gradient(180deg,#fffaf2,#f3e7d7);color:var(--tinta);display:flex;flex-direction:column}
 .phone-top{padding:1rem 1.1rem .8rem;background:var(--bordo);color:var(--branco);display:flex;align-items:center;gap:.75rem}
 .phone-top img{width:34px;height:34px;object-fit:contain}
@@ -134,9 +134,11 @@ html:not(.js) .sms-stage{position:relative}
 @keyframes typing{0%,100%{transform:translateY(0);opacity:.45}50%{transform:translateY(-4px);opacity:1}}
 .lead-toast{position:absolute;z-index:7;background:rgba(255,255,255,.97);color:var(--tinta);border-radius:16px;padding:.8rem 1rem;box-shadow:0 26px 54px rgba(0,0,0,.38);font-size:.86rem;max-width:285px;opacity:0;transform:translateY(26px) rotate(var(--rot,-2deg));will-change:opacity,transform}
 .lead-toast b{color:var(--bordo)}.lead-toast small{display:block;color:var(--suave);font-weight:600;margin-top:.15rem}
-.toast1{right:34vw;top:16%;--rot:-3deg}.toast2{right:3vw;top:24%;--rot:2deg}.toast3{right:35vw;bottom:14%;--rot:2deg}.toast4{right:4vw;bottom:18%;--rot:-2deg}
+.toast1{right:27vw;top:15%;--rot:-3deg}.toast2{right:2.5vw;top:23%;--rot:2deg}.toast3{right:28vw;bottom:13%;--rot:2deg}.toast4{right:3vw;bottom:17%;--rot:-2deg}
+@media(min-width:901px) and (max-width:1150px){.sms-copy{left:5vw;width:38vw}.sms-act h2{font-size:2.55rem}.phone-wrap{right:5vw}.phone{width:min(330px,32vw,38.4svh)}.lead-toast{max-width:240px}.toast1{right:25vw}.toast3{right:26vw}}
 .sms-orbit{position:absolute;right:2vw;top:50%;width:46vw;height:46vw;max-width:720px;max-height:720px;transform:translateY(-50%);border:1px dashed rgba(232,201,145,.28);border-radius:50%;z-index:1;animation:spin 80s linear infinite;pointer-events:none}
-@media(max-width:900px){.sms-scene{height:440vh}.sms-stage{min-height:620px}.sms-copy{left:5vw;right:5vw;width:auto;top:13%;transform:none}.sms-act{justify-content:flex-start}.sms-act h2{font-size:2rem}.sms-act p{font-size:.94rem;max-width:23rem}.phone-wrap{right:50%;top:auto;bottom:3.5%;transform:translateX(50%)}.phone{width:min(300px,72vw);max-height:58svh;transform:rotate(1deg)}.sms{font-size:.8rem;padding:.55rem .72rem}.lead-toast{max-width:210px;font-size:.76rem;padding:.62rem .8rem}.toast1{right:auto;left:4vw;top:38%}.toast2{right:4vw;top:34%}.toast3{right:auto;left:5vw;bottom:30%}.toast4{display:none}.sms-progress{left:5vw;bottom:auto;top:8.5%}.sms-orbit{display:none}}
+@media(max-width:900px){.sms-scene{height:440vh}.sms-stage{min-height:0}.sms-copy{left:6vw;right:6vw;width:auto;top:11.5%;height:30svh;transform:none;z-index:6}.sms-act{justify-content:flex-start}.sms-act .num{font-size:1rem}.sms-act h2{font-size:clamp(1.65rem,7.4vw,2rem);line-height:1.04;margin:.45rem 0 .65rem}.sms-act p{font-size:.9rem;line-height:1.45;max-width:23rem}.phone-wrap{right:50%;top:auto;bottom:2.2%;transform:translateX(50%);z-index:3}.phone{width:min(258px,66vw,24svh);transform:rotate(1deg);border-radius:36px;padding:10px}.phone-screen{border-radius:28px}.phone-top{padding:.75rem .9rem .65rem}.sms-feed{padding:.8rem;gap:.5rem}.sms{font-size:.78rem;padding:.52rem .68rem}.lead-toast{max-width:172px;font-size:.72rem;padding:.55rem .7rem;z-index:7}.toast1{right:auto;left:3vw;top:47%}.toast2{right:3vw;top:57%}.toast3{right:auto;left:3vw;bottom:16%}.toast4{display:none}.sms-progress{left:6vw;bottom:auto;top:9.4%;z-index:7}.sms-orbit{display:none}}
+@media(max-width:900px) and (max-height:700px){.sms-copy{top:12.5%;height:29svh}.sms-act h2{font-size:1.5rem}.sms-act p{font-size:.82rem;line-height:1.38}.phone{width:min(238px,62vw,22.5svh)}.sms-progress{top:10.2%}}
 @media (prefers-reduced-motion: reduce){.sms-scene{height:auto}.sms-stage{position:relative;height:auto;min-height:0;padding:7rem 0}.sms-copy,.phone-wrap{position:relative;left:auto;right:auto;top:auto;bottom:auto;transform:none;width:min(560px,90vw);margin:0 auto 2rem}.sms-act{position:relative;opacity:1!important;visibility:visible!important;margin-bottom:2rem}.sms,.typing,.lead-toast{opacity:1!important;transform:none!important}.lead-toast{position:relative;right:auto;left:auto;top:auto;bottom:auto;margin:1rem auto}.phone{width:min(340px,86vw);margin:0 auto;transform:none}.sms-progress,.sms-orbit{display:none}}
 /* marquee */
 .marquee{background:var(--bordo-fundo);color:var(--gold-claro);overflow:hidden;padding:1.1rem 0;border-block:1px solid rgba(201,162,92,.35)}
@@ -270,9 +272,9 @@ footer{background:var(--bordo-fundo);color:rgba(247,240,230,.72);padding:2.6rem 
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
     <nav class="main" id="mainNav" aria-label="Main navigation">
-      <a href="#pain">The pain &amp; the remedy</a>
+      <a href="#problem">The Problem</a>
       <a href="#services">Services</a>
-      <a href="#system">The system</a>
+      <a href="#system">The System</a>
       <a href="#founder">Meet Qaialla</a>
       <a href="#faq">FAQ</a>
       <a class="btn btn-gold" href="https://wa.me/5551989646800?text=Hello%2C%20Qaialla!%20I%20have%20a%20service%20business%20in%20the%20United%20States%20and%20I%20want%20my%20free%20diagnosis%20with%20Doutora%20Branding%20USA." target="_blank" rel="noopener">Free diagnosis</a>
@@ -298,18 +300,18 @@ footer{background:var(--bordo-fundo);color:rgba(247,240,230,.72);padding:2.6rem 
         <p>Marketing built for the American customer, for Brazilian owned businesses in the United States, and now for American service companies too.</p>
         <div class="ctas">
           <a class="btn btn-gold" href="https://wa.me/5551989646800?text=Hello%2C%20Qaialla!%20I%20have%20a%20service%20business%20in%20the%20United%20States%20and%20I%20want%20my%20free%20diagnosis%20with%20Doutora%20Branding%20USA." target="_blank" rel="noopener">Get my free diagnosis</a>
-          <a class="btn btn-line" href="#pain">See the pain &amp; the remedy</a>
+          <a class="btn btn-line" href="#problem">See how it works</a>
         </div>
       </div>
 
       <div class="caption caption2" id="caption2">
-        <span class="num">01 · The pain</span>
+        <span class="num">01 · The Problem</span>
         <h2>The customer calls. You are <em>on the job site.</em></h2>
         <p>She asks three companies for an estimate at the same time. Whoever answers first, books first. Your answer comes hours later, when the job already belongs to someone else.</p>
       </div>
 
       <div class="caption caption3" id="caption3">
-        <span class="num">02 · The remedy</span>
+        <span class="num">02 · The System</span>
         <h2>Now, the system <em>answers for you.</em></h2>
         <p>Found on Google, trusted on Instagram, answered in minutes and followed up with care. You step in only where it matters: closing.</p>
         <a class="btn btn-bordo" href="https://wa.me/5551989646800?text=Hello%2C%20Qaialla!%20I%20want%20the%20Doutora%20Branding%20USA%20system%20in%20my%20business." target="_blank" rel="noopener">Build this in my business</a>
@@ -364,7 +366,7 @@ footer{background:var(--bordo-fundo);color:rgba(247,240,230,.72);padding:2.6rem 
           <p>House cleaning, a remodel estimate, a beauty appointment. The request arrives while you are working, driving or with a client. This is where most jobs are quietly lost.</p>
         </article>
         <article class="sms-act" data-sms-act>
-          <span class="num">03 · The remedy answers</span>
+          <span class="num">03 · Answered in minutes</span>
           <h2>Answered in minutes, <em>in English.</em></h2>
           <p>Your AI agent, delivered and installed by Doutora Branding, greets, asks the right questions and qualifies city, scope and timeline. You approve what represents your brand.</p>
         </article>
@@ -402,12 +404,12 @@ footer{background:var(--bordo-fundo);color:rgba(247,240,230,.72);padding:2.6rem 
     </div>
   </div>
 
-  <!-- PAIN -> REMEDY BY SEGMENT -->
-  <section class="white" id="pain">
+  <!-- CHALLENGES BY SEGMENT -->
+  <section class="white" id="problem">
     <div class="wrap">
-      <span class="label label-dark reveal">The pain, then the remedy</span>
+      <span class="label label-dark reveal">Where businesses lose customers</span>
       <h2 class="title reveal">You do not have a quality problem.<br/>You have a <em>visibility and follow up</em> problem.</h2>
-      <p class="lead reveal">The American customer searches on Google, checks reviews, looks at Instagram, compares two or three companies and messages the one that feels safest and answers first. Here is exactly where it hurts in your segment, and exactly what we build to fix it.</p>
+      <p class="lead reveal">The American customer searches on Google, checks reviews, looks at Instagram, compares two or three companies and messages the one that feels safest and answers first. Here is what is happening in your segment, and what we build to change it.</p>
 
       <div class="stats reveal">
         <div class="stat"><b><span data-count="3">0</span></b><span>core segments we specialize in</span></div>
@@ -420,7 +422,7 @@ footer{background:var(--bordo-fundo);color:rgba(247,240,230,.72);padding:2.6rem 
         <div class="seg-head reveal"><span class="n">01</span><h3>House cleaning</h3></div>
         <div class="seg-grid">
           <div class="pr pain-card reveal" data-tilt>
-            <span class="tag">The pain</span>
+            <span class="tag">The challenge</span>
             <h4>You clean all day, and the American customer does not even know you exist.</h4>
             <p>Referrals are wonderful, until the month they do not come. Meanwhile, a homeowner nearby searches “house cleaning near me”, finds your competitor first, sees reviews and photos, and books her instead.</p>
             <ul>
@@ -430,7 +432,7 @@ footer{background:var(--bordo-fundo);color:rgba(247,240,230,.72);padding:2.6rem 
             </ul>
           </div>
           <div class="pr remedy-card reveal d1" data-tilt>
-            <span class="tag">The remedy</span>
+            <span class="tag">How we help</span>
             <h4>Be the first name she finds, and the safest one she messages.</h4>
             <p>We build your Google Business Profile to rank nearby, a website that turns visits into estimate requests, Instagram proof that sells trust, and AI agents installed to answer and qualify in minutes, even while you are cleaning.</p>
             <ul>
@@ -446,7 +448,7 @@ footer{background:var(--bordo-fundo);color:rgba(247,240,230,.72);padding:2.6rem 
         <div class="seg-head reveal"><span class="n">02</span><h3>Construction &amp; remodeling</h3></div>
         <div class="seg-grid">
           <div class="pr pain-card reveal" data-tilt>
-            <span class="tag">The pain</span>
+            <span class="tag">The challenge</span>
             <h4>Big jobs are decided before you ever hear about them.</h4>
             <p>A homeowner planning a kitchen or bathroom remodel compares portfolios, reviews and websites for days. If your company looks small online, you are not even invited to estimate, no matter how good your crew is.</p>
             <ul>
@@ -456,7 +458,7 @@ footer{background:var(--bordo-fundo);color:rgba(247,240,230,.72);padding:2.6rem 
             </ul>
           </div>
           <div class="pr remedy-card reveal d1" data-tilt>
-            <span class="tag">The remedy</span>
+            <span class="tag">How we help</span>
             <h4>Look like the company that deserves the big contract.</h4>
             <p>A premium website with your projects, Google reviews working for you, Instagram showing process and finished work, paid traffic in the right neighborhoods, and AI agents qualifying every request by city, scope and timeline.</p>
             <ul>
@@ -472,7 +474,7 @@ footer{background:var(--bordo-fundo);color:rgba(247,240,230,.72);padding:2.6rem 
         <div class="seg-head reveal"><span class="n">03</span><h3>Beauty &amp; aesthetics</h3></div>
         <div class="seg-grid">
           <div class="pr pain-card reveal" data-tilt>
-            <span class="tag">The pain</span>
+            <span class="tag">The challenge</span>
             <h4>Your talent is booked by whoever posts prettier, not better.</h4>
             <p>In beauty, the customer buys with her eyes first. If your Instagram does not show transformation, hygiene, process and personality, she books the studio down the street, even if your hands are better.</p>
             <ul>
@@ -482,7 +484,7 @@ footer{background:var(--bordo-fundo);color:rgba(247,240,230,.72);padding:2.6rem 
             </ul>
           </div>
           <div class="pr remedy-card reveal d1" data-tilt>
-            <span class="tag">The remedy</span>
+            <span class="tag">How we help</span>
             <h4>Turn your feed into a booking machine with a premium face.</h4>
             <p>Instagram managed around proof and desire, Google presence for “near me” searches, a website with services and booking path, campaigns to fill slow days, and AI agents reminding, rebooking and answering while you are with a client.</p>
             <ul>
