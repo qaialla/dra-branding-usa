@@ -1,0 +1,911 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<meta name="color-scheme" content="light"/>
+<meta name="description" content="Doutora Branding USA: websites, Google Business Profile, Instagram management, paid traffic and AI agents installed for Brazilian owned businesses and American service companies in the United States. House cleaning, construction, beauty and more."/>
+<link rel="icon" href="assets/db-monogram.png"/>
+<title>Doutora Branding USA | Marketing Built for the American Customer</title>
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bordo:#4A0812;--bordo-vivo:#5E0C18;--bordo-fundo:#36060F;--gold:#C9A25C;--gold-claro:#E8C991;--gold-escuro:#96702E;--creme:#F7F0E6;--branco:#fff;--tinta:#2B1B1B;--suave:#6B5555;--linha:#E7DAC8;--serif:"Cormorant Garamond",Georgia,serif;--sans:"Montserrat",system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;font-family:var(--sans);background:var(--bordo);color:var(--tinta);line-height:1.65;overflow-x:clip;-webkit-font-smoothing:antialiased}
+::selection{background:var(--gold);color:var(--bordo)}img{max-width:100%;display:block}a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{width:min(1200px,90%);margin:0 auto}
+.label{font-size:.72rem;font-weight:600;letter-spacing:.32em;text-transform:uppercase}
+.label-gold{color:var(--gold-claro)}.label-dark{color:var(--gold-escuro)}
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:.6rem;text-decoration:none;font-weight:600;font-size:.95rem;letter-spacing:.03em;border-radius:999px;padding:1rem 2.3rem;border:1px solid transparent;cursor:pointer;transition:background .3s,color .3s,border-color .3s,transform .3s,box-shadow .3s}
+.btn::after{content:"";position:absolute;top:0;left:-80%;width:55%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);transition:left .65s ease}
+.btn:hover::after{left:125%}
+.btn-gold{background:linear-gradient(135deg,var(--gold-claro),var(--gold) 55%,var(--gold-escuro));color:#2A1503;box-shadow:0 14px 34px rgba(201,162,92,.35)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 20px 44px rgba(201,162,92,.45)}
+.btn-bordo{background:var(--bordo);color:var(--branco)}.btn-bordo:hover{background:var(--bordo-vivo);transform:translateY(-2px)}
+.btn-line{border-color:rgba(232,201,145,.6);color:var(--branco);background:transparent}
+.btn-line:hover{border-color:var(--gold-claro);background:rgba(232,201,145,.1);transform:translateY(-2px)}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold-escuro),var(--gold-claro));z-index:80}
+/* header */
+header{position:fixed;top:0;left:0;right:0;z-index:50;color:var(--branco);transition:background .45s,color .45s,border-color .45s;border-bottom:1px solid transparent}
+header.on-light{background:rgba(247,240,230,.94);backdrop-filter:blur(14px);color:var(--bordo);border-bottom-color:var(--linha)}
+.header-in{display:flex;align-items:center;justify-content:space-between;gap:1.2rem;padding:.9rem 0}
+.brand{display:flex;align-items:center;gap:.8rem;text-decoration:none}
+.brand img{height:42px;width:auto;filter:drop-shadow(0 6px 14px rgba(0,0,0,.35))}
+.brand span{font-family:var(--serif);font-size:1.32rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;line-height:1}
+.brand small{display:block;font-family:var(--sans);font-size:.6rem;letter-spacing:.42em;color:var(--gold-claro);margin-top:.25rem}
+header.on-light .brand small{color:var(--gold-escuro)}
+nav.main{display:flex;align-items:center;gap:2.2rem}
+nav.main a{text-decoration:none;font-size:.88rem;font-weight:500;letter-spacing:.04em;opacity:.92}
+nav.main a:hover{opacity:1;color:var(--gold-claro)}
+header.on-light nav.main a:hover{color:var(--gold-escuro)}
+nav.main .btn{padding:.65rem 1.5rem;font-size:.86rem;opacity:1}
+.menu-btn{display:none;background:transparent;border:1px solid rgba(201,162,92,.65);border-radius:8px;width:44px;height:44px;cursor:pointer;color:inherit;place-items:center}
+@media(max-width:900px){.brand span{font-size:1.05rem}.brand img{height:36px}nav.main{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:.6rem 5% 1.3rem;background:rgba(54,6,15,.98);color:var(--branco)}header.on-light nav.main{background:rgba(247,240,230,.98);color:var(--bordo)}nav.main.open{display:flex}nav.main a{padding:.85rem 0;border-bottom:1px solid rgba(201,162,92,.25)}nav.main .btn{margin-top:1rem;border-bottom:none}.menu-btn{display:grid}}
+/* cinematic scene, same mechanics as the Portuguese sales page */
+.scene{position:relative;height:390vh;background:var(--bordo)}
+html:not(.js) .scene{height:auto}
+.stage{position:sticky;top:0;height:100svh;min-height:620px;overflow:hidden;background:radial-gradient(72% 56% at 50% 30%,var(--bordo-vivo) 0%,var(--bordo) 68%)}
+html:not(.js) .stage{position:relative}
+#dust{position:absolute;inset:0;z-index:3;pointer-events:none}
+.beam{position:absolute;inset:-10% auto -10% 50%;width:52vw;transform:translateX(-50%) rotate(7deg);background:linear-gradient(90deg,transparent,rgba(232,201,145,.09),transparent);z-index:1;pointer-events:none}
+.glow{position:absolute;left:50%;top:39%;width:64vmin;height:64vmin;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(232,201,145,.28),transparent 65%);z-index:1;pointer-events:none;animation:pulse 5s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.65;transform:translate(-50%,-50%) scale(1)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.08)}}
+.ring{position:absolute;left:50%;top:39%;border:1px solid rgba(201,162,92,.35);border-radius:50%;transform:translate(-50%,-50%);z-index:1;pointer-events:none}
+.ring.r1{width:52vmin;height:52vmin;animation:spin 46s linear infinite}
+.ring.r2{width:68vmin;height:68vmin;border-style:dashed;opacity:.55;animation:spin 70s linear infinite reverse}
+@keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+.wash{position:absolute;inset:0;background:var(--creme);opacity:0;z-index:2;pointer-events:none}
+.db{position:absolute;left:50%;top:39%;width:min(400px,34vw);transform:translate(-50%,-50%);z-index:4;filter:drop-shadow(0 34px 60px rgba(0,0,0,.45));will-change:transform,opacity}
+.act1{position:absolute;left:50%;top:64%;transform:translateX(-50%);width:min(820px,92vw);text-align:center;z-index:8;color:var(--branco);will-change:transform,opacity}
+.act1 .rule{width:64px;height:1px;background:var(--gold);margin:0 auto 1.5rem}
+.act1 h1{font-family:var(--serif);font-weight:500;font-size:clamp(2.3rem,4.6vw,3.9rem);line-height:1.08;margin:0 0 1rem}
+.act1 h1 em{color:var(--gold-claro);font-style:italic}
+.act1 p{margin:0 auto 1.9rem;max-width:36rem;color:rgba(247,240,230,.85);font-size:1rem}
+.act1 .ctas{display:flex;gap:.9rem;justify-content:center;flex-wrap:wrap}
+.cue{position:absolute;left:6vw;bottom:2rem;z-index:8;display:flex;flex-direction:column;align-items:flex-start;gap:.55rem;color:rgba(247,240,230,.75);font-size:.68rem;font-weight:600;letter-spacing:.34em;text-transform:uppercase}
+.cue i{display:block;width:1px;height:42px;background:linear-gradient(var(--gold-claro),transparent);transform-origin:top;animation:cue 2.4s ease-in-out infinite}
+@keyframes cue{0%,100%{transform:scaleY(.35);opacity:.5}50%{transform:scaleY(1);opacity:1}}
+.caption{position:absolute;left:6vw;top:50%;width:min(460px,36vw);z-index:8;--baseY:-50%;transform:translateY(-50%);will-change:transform,opacity}
+.js .caption{opacity:0}
+.caption .num{font-family:var(--serif);font-style:italic;font-size:1.15rem;color:var(--gold);letter-spacing:.08em}
+.caption h2{font-family:var(--serif);font-weight:500;font-size:clamp(2.2rem,3.7vw,3.5rem);line-height:1.07;margin:.7rem 0 1.1rem}
+.caption h2 em{font-style:italic}.caption p{margin:0;font-size:1rem;max-width:27rem}
+.caption2{color:var(--branco)}.caption2 h2 em{color:var(--gold-claro)}.caption2 p{color:rgba(247,240,230,.87)}
+.caption3{color:var(--bordo)}.caption3 h2 em{color:var(--gold-escuro)}.caption3 p{color:var(--suave)}
+.caption3 .btn{margin-top:1.8rem}.caption3 .note{display:block;margin-top:.9rem;font-size:.85rem;color:var(--suave);font-weight:500}
+.chip{position:absolute;z-index:6;background:rgba(255,255,255,.97);color:var(--tinta);border-radius:14px;padding:.72rem 1.05rem;font-size:.86rem;font-weight:500;box-shadow:0 22px 44px rgba(30,2,8,.38);max-width:290px;will-change:transform,opacity}
+.js .chip{opacity:0}
+.chip small{display:block;color:var(--suave);font-size:.72rem;font-weight:600;letter-spacing:.06em;margin-top:.15rem}
+.chip.alert{border-left:3px solid var(--gold)}
+.chip.c1{right:38vw;top:20%}.chip.c2{right:10vw;top:14%}.chip.c3{right:43vw;top:68%}.chip.c4{right:13vw;top:77%}
+.panel{position:absolute;right:24vw;top:52%;width:min(420px,33vw);z-index:7;background:var(--branco);border-radius:18px;box-shadow:0 55px 100px rgba(30,2,8,.42);padding:1.45rem 1.5rem 1.25rem;--baseY:-50%;transform:translateY(-50%);will-change:transform,opacity}
+.js .panel{opacity:0}
+.p-head{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-bottom:.95rem;border-bottom:1px solid var(--linha)}
+.p-head b{font-size:.92rem;color:var(--bordo)}.p-head span{display:inline-flex;align-items:center;gap:.45rem;font-size:.76rem;font-weight:600;color:var(--suave)}
+.p-head span i{width:8px;height:8px;border-radius:50%;background:var(--gold);animation:blink 1.8s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.35}}
+.p-chat{display:flex;flex-direction:column;gap:.55rem;padding:1rem 0 .4rem}
+.bub{max-width:88%;padding:.62rem .85rem;border-radius:14px;font-size:.88rem;line-height:1.45}
+.bub.in{align-self:flex-start;background:var(--creme);border-bottom-left-radius:4px}
+.bub.out{align-self:flex-end;background:var(--bordo);color:var(--branco);border-bottom-right-radius:4px}
+.p-label{margin:1rem 0 .2rem}
+.p-rows div{display:flex;gap:.7rem;align-items:baseline;padding:.58rem 0;border-top:1px solid var(--linha);font-size:.92rem}
+.p-rows div:first-child{border-top:none}.p-rows .ck{color:var(--gold-escuro);font-weight:700}.p-rows b{color:var(--bordo)}
+@media(max-width:860px){.scene{height:370vh}.stage{min-height:600px}.db{width:58vw;top:30%}.act1{top:52%}.act1 h1{font-size:2.1rem}.act1 p{font-size:.94rem}.caption{left:5vw;right:5vw;width:auto;top:12.5%;--baseY:0%;transform:none}.caption h2{font-size:2rem}.caption p{font-size:.94rem;max-width:22rem}.panel{left:4vw;right:auto;top:auto;bottom:3.5%;width:76vw;padding:1rem 1.05rem .85rem;--baseY:0%;transform:none}.caption3{top:11%}.p-chat .bub:nth-child(3){display:none}.bub{font-size:.8rem;padding:.5rem .72rem}.p-rows div{font-size:.82rem;padding:.38rem 0}.caption3 h2{font-size:1.85rem}.caption3 .btn{margin-top:1.1rem;padding:.85rem 1.7rem}.chip{font-size:.78rem;max-width:215px;padding:.6rem .85rem}.chip.c1{right:auto;left:5vw;top:50%}.chip.c2{right:5vw;top:44%}.chip.c3{right:auto;left:7vw;top:65%}.chip.c4{right:6vw;top:68%}.cue{display:none}}
+
+/* SMS cinematic scroll scene: sections crossfade, clients text in */
+.sms-scene{position:relative;height:460vh;background:radial-gradient(80% 60% at 70% 20%,var(--bordo-vivo),var(--bordo-fundo) 72%);color:var(--branco)}
+html:not(.js) .sms-scene{height:auto}
+.sms-stage{position:sticky;top:0;height:100svh;min-height:640px;overflow:hidden}
+html:not(.js) .sms-stage{position:relative}
+.sms-stage::before{content:"";position:absolute;inset:0;background:radial-gradient(42% 34% at 72% 48%,rgba(232,201,145,.22),transparent 70%),radial-gradient(30% 24% at 18% 78%,rgba(201,162,92,.14),transparent 70%);pointer-events:none}
+.sms-copy{position:absolute;left:6vw;top:50%;width:min(500px,40vw);transform:translateY(-50%);z-index:5}
+.sms-act{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;opacity:0;visibility:hidden;will-change:opacity,transform}
+.sms-act:first-child{position:relative}
+.js .sms-act{opacity:0}
+.sms-act .num{font-family:var(--serif);font-style:italic;color:var(--gold-claro);font-size:1.15rem}
+.sms-act h2{font-family:var(--serif);font-weight:500;font-size:clamp(2.3rem,4vw,3.8rem);line-height:1.06;margin:.7rem 0 1rem}
+.sms-act h2 em{color:var(--gold-claro);font-style:italic}
+.sms-act p{color:rgba(247,240,230,.87);margin:0;max-width:28rem}
+.sms-progress{position:absolute;left:6vw;bottom:7vh;display:flex;gap:.55rem;z-index:6}
+.sms-progress i{width:34px;height:3px;border-radius:99px;background:rgba(232,201,145,.28);overflow:hidden;position:relative}
+.sms-progress i::after{content:"";position:absolute;inset:0;background:var(--gold-claro);transform:scaleX(var(--fill,0));transform-origin:left}
+.phone-wrap{position:absolute;right:9vw;top:50%;transform:translateY(-50%);z-index:4;will-change:transform}
+.phone{width:min(370px,34vw);aspect-ratio:9/19.2;max-height:82svh;background:#12030a;border:1px solid rgba(232,201,145,.55);border-radius:44px;padding:14px;box-shadow:0 60px 120px rgba(0,0,0,.55),0 0 0 8px rgba(255,255,255,.04),0 0 90px rgba(201,162,92,.22);transform:rotate(2deg)}
+.phone-screen{height:100%;border-radius:34px;overflow:hidden;background:linear-gradient(180deg,#fffaf2,#f3e7d7);color:var(--tinta);display:flex;flex-direction:column}
+.phone-top{padding:1rem 1.1rem .8rem;background:var(--bordo);color:var(--branco);display:flex;align-items:center;gap:.75rem}
+.phone-top img{width:34px;height:34px;object-fit:contain}
+.phone-top b{font-size:.92rem;line-height:1.15}.phone-top small{display:block;color:var(--gold-claro);font-size:.72rem;margin-top:.15rem}
+.phone-top .live{margin-left:auto;font-size:.68rem;font-weight:700;letter-spacing:.12em;color:#2A1503;background:var(--gold-claro);padding:.32rem .55rem;border-radius:99px}
+.sms-feed{flex:1;padding:1rem;display:flex;flex-direction:column;gap:.62rem;overflow:hidden;position:relative}
+.sms{max-width:88%;padding:.68rem .85rem;border-radius:18px;font-size:.88rem;line-height:1.42;box-shadow:0 10px 24px rgba(74,8,18,.10);opacity:0;transform:translateY(22px) scale(.96);will-change:opacity,transform}
+.js .sms{opacity:0}
+.sms small{display:block;margin-top:.28rem;font-size:.68rem;font-weight:700;letter-spacing:.05em;opacity:.68}
+.sms.in{align-self:flex-start;background:#fff;border-bottom-left-radius:5px}
+.sms.out{align-self:flex-end;background:var(--bordo);color:#fff;border-bottom-right-radius:5px}
+.sms.system{align-self:center;background:rgba(201,162,92,.22);border:1px solid rgba(150,112,46,.35);color:var(--bordo);font-size:.76rem;font-weight:700;text-align:center;border-radius:99px;padding:.45rem .8rem}
+.typing{align-self:flex-start;background:#fff;border-radius:18px;border-bottom-left-radius:5px;padding:.72rem .9rem;display:flex;gap:5px;opacity:0;transform:translateY(14px)}
+.typing i{width:7px;height:7px;border-radius:50%;background:var(--gold-escuro);animation:typing 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes typing{0%,100%{transform:translateY(0);opacity:.45}50%{transform:translateY(-4px);opacity:1}}
+.lead-toast{position:absolute;z-index:7;background:rgba(255,255,255,.97);color:var(--tinta);border-radius:16px;padding:.8rem 1rem;box-shadow:0 26px 54px rgba(0,0,0,.38);font-size:.86rem;max-width:285px;opacity:0;transform:translateY(26px) rotate(var(--rot,-2deg));will-change:opacity,transform}
+.lead-toast b{color:var(--bordo)}.lead-toast small{display:block;color:var(--suave);font-weight:600;margin-top:.15rem}
+.toast1{right:34vw;top:16%;--rot:-3deg}.toast2{right:3vw;top:24%;--rot:2deg}.toast3{right:35vw;bottom:14%;--rot:2deg}.toast4{right:4vw;bottom:18%;--rot:-2deg}
+.sms-orbit{position:absolute;right:2vw;top:50%;width:46vw;height:46vw;max-width:720px;max-height:720px;transform:translateY(-50%);border:1px dashed rgba(232,201,145,.28);border-radius:50%;z-index:1;animation:spin 80s linear infinite;pointer-events:none}
+@media(max-width:900px){.sms-scene{height:440vh}.sms-stage{min-height:620px}.sms-copy{left:5vw;right:5vw;width:auto;top:13%;transform:none}.sms-act{justify-content:flex-start}.sms-act h2{font-size:2rem}.sms-act p{font-size:.94rem;max-width:23rem}.phone-wrap{right:50%;top:auto;bottom:3.5%;transform:translateX(50%)}.phone{width:min(300px,72vw);max-height:58svh;transform:rotate(1deg)}.sms{font-size:.8rem;padding:.55rem .72rem}.lead-toast{max-width:210px;font-size:.76rem;padding:.62rem .8rem}.toast1{right:auto;left:4vw;top:38%}.toast2{right:4vw;top:34%}.toast3{right:auto;left:5vw;bottom:30%}.toast4{display:none}.sms-progress{left:5vw;bottom:auto;top:8.5%}.sms-orbit{display:none}}
+@media (prefers-reduced-motion: reduce){.sms-scene{height:auto}.sms-stage{position:relative;height:auto;min-height:0;padding:7rem 0}.sms-copy,.phone-wrap{position:relative;left:auto;right:auto;top:auto;bottom:auto;transform:none;width:min(560px,90vw);margin:0 auto 2rem}.sms-act{position:relative;opacity:1!important;visibility:visible!important;margin-bottom:2rem}.sms,.typing,.lead-toast{opacity:1!important;transform:none!important}.lead-toast{position:relative;right:auto;left:auto;top:auto;bottom:auto;margin:1rem auto}.phone{width:min(340px,86vw);margin:0 auto;transform:none}.sms-progress,.sms-orbit{display:none}}
+/* marquee */
+.marquee{background:var(--bordo-fundo);color:var(--gold-claro);overflow:hidden;padding:1.1rem 0;border-block:1px solid rgba(201,162,92,.35)}
+.marquee-track{display:flex;gap:3rem;width:max-content;animation:marq 30s linear infinite;font-family:var(--serif);font-size:1.35rem;font-style:italic;white-space:nowrap}
+.marquee:hover .marquee-track{animation-play-state:paused}
+@keyframes marq{to{transform:translateX(-50%)}}
+.marquee span i{color:var(--gold);font-style:normal;padding-left:3rem}
+/* sections */
+section{padding:8rem 0}@media(max-width:760px){section{padding:5rem 0}}
+.white{background:var(--branco)}.creme{background:var(--creme)}
+h2.title{font-family:var(--serif);font-weight:500;font-size:clamp(2.3rem,4.4vw,3.8rem);line-height:1.08;margin:.9rem 0 1.1rem;color:var(--bordo)}
+h2.title em{font-style:italic;color:var(--gold-escuro)}
+.lead{color:var(--suave);font-size:1.05rem;max-width:44rem;margin:0}
+.js .reveal{opacity:0;transform:translateY(30px);transition:opacity .95s ease,transform .95s cubic-bezier(.2,.7,.2,1)}
+.js .reveal.in{opacity:1;transform:none}
+.js .reveal.d1{transition-delay:.12s}.js .reveal.d2{transition-delay:.24s}.js .reveal.d3{transition-delay:.36s}
+/* counters */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2rem;margin-top:4rem;padding-top:3rem;border-top:1px solid var(--linha);text-align:center}
+.stat b{font-family:var(--serif);font-size:clamp(2.6rem,5vw,4rem);font-weight:600;color:var(--bordo);line-height:1}
+.stat b em{color:var(--gold-escuro);font-style:italic}
+.stat span{display:block;margin-top:.5rem;color:var(--suave);font-size:.9rem;letter-spacing:.04em}
+/* pain -> remedy */
+.seg{margin-top:4.5rem;border-top:1px solid var(--linha)}
+.seg-head{display:flex;align-items:baseline;gap:1.4rem;padding:2.6rem 0 .4rem;flex-wrap:wrap}
+.seg-head .n{font-family:var(--serif);font-style:italic;font-size:1.6rem;color:var(--gold-escuro)}
+.seg-head h3{font-family:var(--serif);font-weight:500;font-size:clamp(2rem,3.6vw,3rem);color:var(--bordo);margin:0;line-height:1.05}
+.seg-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;padding:1.6rem 0 3rem}
+@media(max-width:820px){.seg-grid{grid-template-columns:1fr}}
+.pr{border-radius:18px;padding:2rem;position:relative;overflow:hidden;transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s;transform-style:preserve-3d;will-change:transform}
+.pr .tag{font-size:.68rem;font-weight:700;letter-spacing:.3em;text-transform:uppercase}
+.pr h4{font-family:var(--serif);font-weight:600;font-size:1.55rem;line-height:1.2;margin:.8rem 0 .7rem}
+.pr p{margin:0;font-size:.98rem}
+.pr.pain-card{background:linear-gradient(160deg,#2A050C,var(--bordo));color:var(--creme);box-shadow:0 30px 60px rgba(54,6,15,.35)}
+.pr.pain-card .tag{color:var(--gold-claro)}.pr.pain-card p{color:rgba(247,240,230,.85)}
+.pr.remedy-card{background:var(--branco);border:1px solid var(--linha);box-shadow:0 30px 60px rgba(74,8,18,.12)}
+.pr.remedy-card::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:linear-gradient(90deg,var(--gold-escuro),var(--gold-claro))}
+.pr.remedy-card .tag{color:var(--gold-escuro)}.pr.remedy-card h4{color:var(--bordo)}.pr.remedy-card p{color:var(--suave)}
+.pr ul{margin:1rem 0 0;padding:0;list-style:none}
+.pr li{display:flex;gap:.6rem;padding:.42rem 0;font-size:.94rem}
+.pr li .ck{color:var(--gold-escuro);font-weight:700}
+.pr.pain-card li .x{color:var(--gold-claro);font-weight:700}
+.arrow-row{display:flex;justify-content:center;margin:-.4rem 0 .2rem;color:var(--gold-escuro);font-family:var(--serif);font-style:italic;font-size:1.2rem}
+/* services tilt cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.6rem;margin-top:3.5rem;perspective:1200px}
+.card{background:var(--branco);border:1px solid var(--linha);border-radius:18px;padding:2.1rem;position:relative;overflow:hidden;transition:box-shadow .45s;transform-style:preserve-3d;will-change:transform}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(232,201,145,.28),transparent 60%);opacity:0;transition:opacity .4s;pointer-events:none}
+.card:hover{box-shadow:0 34px 70px rgba(74,8,18,.18)}.card:hover::before{opacity:1}
+.card .n{font-family:var(--serif);font-style:italic;font-size:1.3rem;color:var(--gold-escuro)}
+.card h3{font-family:var(--serif);font-weight:600;font-size:1.7rem;color:var(--bordo);margin:.6rem 0 .6rem;line-height:1.15}
+.card p{color:var(--suave);margin:0;font-size:.98rem}
+/* system moves */
+.moves{margin-top:4rem}
+.move{display:grid;grid-template-columns:110px 1fr 1.25fr;gap:2.4rem;align-items:baseline;padding:2.7rem 0;border-top:1px solid var(--linha)}
+.move:last-child{border-bottom:1px solid var(--linha)}
+.move .n{font-family:var(--serif);font-style:italic;font-size:1.7rem;color:var(--gold-escuro)}
+.move h3{font-family:var(--serif);font-weight:500;font-size:clamp(1.9rem,3vw,2.6rem);line-height:1.1;margin:0;color:var(--bordo)}
+.move p{margin:0;color:var(--suave);max-width:32rem}
+@media(max-width:820px){.move{grid-template-columns:52px 1fr;gap:1rem 1.2rem;padding:2.1rem 0}.move p{grid-column:2}}
+.human{margin-top:2.6rem;font-family:var(--serif);font-size:clamp(1.35rem,2.4vw,1.8rem);font-style:italic;color:var(--bordo);max-width:48rem;line-height:1.4}
+.niches{margin-top:5rem;padding-top:3rem;border-top:1px solid var(--linha)}
+.niches p{font-family:var(--serif);font-weight:500;font-size:clamp(1.7rem,3.4vw,2.8rem);line-height:1.32;color:var(--bordo);margin:1rem 0 0;max-width:60rem}
+.niches p i{color:var(--gold);font-style:normal;padding:0 .35rem}
+.niches .obs{font-family:var(--sans);font-size:.95rem;color:var(--suave);margin-top:1.1rem}
+/* founder */
+.founder{background:radial-gradient(70% 55% at 18% 20%,var(--bordo-vivo) 0%,var(--bordo) 62%);color:var(--branco);position:relative;overflow:hidden}
+.founder::before{content:"";position:absolute;inset:0;background:radial-gradient(38% 30% at 82% 18%,rgba(232,201,145,.20),transparent 70%),radial-gradient(30% 24% at 8% 88%,rgba(201,162,92,.14),transparent 70%);pointer-events:none}
+.founder-grid{position:relative;display:grid;grid-template-columns:minmax(300px,440px) 1fr;gap:clamp(2.4rem,6vw,5.5rem);align-items:center}
+@media(max-width:900px){.founder-grid{grid-template-columns:1fr}}
+.portrait{position:relative;max-width:440px;margin:0 auto;width:100%}
+.portrait::before{content:"";position:absolute;inset:-14px;border:1px solid rgba(232,201,145,.55);border-radius:26px;pointer-events:none}
+.portrait::after{content:"";position:absolute;inset:auto -30px -30px auto;width:150px;height:150px;border:1px dashed rgba(232,201,145,.4);border-radius:50%;animation:spin 60s linear infinite;pointer-events:none}
+.portrait img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 18%;border-radius:20px;box-shadow:0 50px 100px rgba(0,0,0,.5)}
+.portrait figcaption{position:absolute;left:18px;right:18px;bottom:18px;background:rgba(54,6,15,.86);backdrop-filter:blur(10px);border:1px solid rgba(232,201,145,.45);border-radius:14px;padding:.9rem 1.1rem}
+.portrait figcaption b{font-family:var(--serif);font-size:1.45rem;font-weight:600;letter-spacing:.04em;display:block;line-height:1.1}
+.portrait figcaption span{color:var(--gold-claro);font-size:.78rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase}
+.founder h2{font-family:var(--serif);font-weight:500;font-size:clamp(2.4rem,4.6vw,4rem);line-height:1.07;margin:.9rem 0 1.2rem}
+.founder h2 em{font-style:italic;color:var(--gold-claro)}
+.founder .bio{color:rgba(247,240,230,.9);font-size:1.04rem;max-width:40rem;margin:0 0 1rem}
+.founder .bio strong{color:var(--branco)}
+.founder-tags{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.7rem 0 0;padding:0;list-style:none}
+.founder-tags li{border:1px solid rgba(232,201,145,.5);color:var(--gold-claro);border-radius:999px;padding:.48rem 1rem;font-size:.82rem;font-weight:600;letter-spacing:.04em;background:rgba(255,255,255,.04)}
+.founder-quote{margin:2rem 0 0;padding:1.4rem 0 0;border-top:1px solid rgba(201,162,92,.35);font-family:var(--serif);font-style:italic;font-size:clamp(1.35rem,2.4vw,1.8rem);line-height:1.4;color:var(--creme);max-width:42rem}
+.founder-quote span{display:block;margin-top:.8rem;font-family:var(--sans);font-style:normal;font-size:.82rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-claro)}
+.founder .btn{margin-top:2.1rem}
+/* offer */
+.offer{background:radial-gradient(75% 60% at 50% 0%,var(--bordo-vivo) 0%,var(--bordo) 65%);color:var(--branco);text-align:center;position:relative;overflow:hidden}
+.offer .logo{width:min(300px,66vw);margin:0 auto 2.4rem;filter:drop-shadow(0 26px 50px rgba(0,0,0,.45))}
+.offer h2{font-family:var(--serif);font-weight:500;font-size:clamp(2.2rem,4.4vw,3.6rem);line-height:1.1;margin:.9rem auto 0;max-width:52rem}
+.offer h2 em{font-style:italic;color:var(--gold-claro)}
+.offer .cap{color:rgba(247,240,230,.87);max-width:40rem;margin:1.4rem auto 0;font-size:1.03rem}
+.includes{list-style:none;margin:3.4rem auto 0;padding:0;max-width:920px;display:grid;grid-template-columns:1fr 1fr;column-gap:3.5rem;text-align:left}
+.includes li{display:flex;gap:.85rem;align-items:baseline;padding:1.05rem 0;border-top:1px solid rgba(201,162,92,.32);font-size:.99rem}
+.includes .ck{color:var(--gold-claro);font-weight:700}
+@media(max-width:700px){.includes{grid-template-columns:1fr}}
+.offer .fine{color:rgba(247,240,230,.68);font-size:.9rem;max-width:44rem;margin:2.4rem auto 0}
+.offer .btn{margin-top:2.3rem}
+/* faq */
+.faq{max-width:860px;margin-top:2.8rem}
+details{border-top:1px solid var(--linha)}details:last-child{border-bottom:1px solid var(--linha)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1.2rem;padding:1.45rem 0;font-family:var(--serif);font-weight:600;font-size:1.45rem;color:var(--bordo);min-height:3.4rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--serif);font-size:1.8rem;color:var(--gold-escuro);line-height:1;transition:transform .35s}
+details[open] summary::after{transform:rotate(45deg)}
+.faq-body{overflow:hidden;transition:height .45s cubic-bezier(.2,.7,.2,1)}
+details p{margin:0;padding:0 2.5rem 1.6rem 0;color:var(--suave);max-width:46rem}
+/* final */
+.final{background:radial-gradient(75% 65% at 50% 115%,var(--bordo-vivo) 0%,var(--bordo) 62%);color:var(--branco);text-align:center;position:relative;overflow:hidden}
+.final .logo{width:min(340px,74vw);margin:0 auto 2.6rem;filter:drop-shadow(0 26px 50px rgba(0,0,0,.45))}
+.final h2{font-family:var(--serif);font-weight:500;font-size:clamp(2.4rem,5vw,4.2rem);line-height:1.1;margin:0 auto 1.2rem;max-width:52rem}
+.final h2 em{font-style:italic;color:var(--gold-claro)}
+.final p{color:rgba(247,240,230,.87);max-width:38rem;margin:0 auto 2.4rem;font-size:1.05rem}
+.final .phone{display:block;margin-top:1.4rem;color:var(--gold-claro);font-weight:600;letter-spacing:.06em;text-decoration:none}
+footer{background:var(--bordo-fundo);color:rgba(247,240,230,.72);padding:2.6rem 0 calc(2.6rem + env(safe-area-inset-bottom,0px))}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:1.6rem;flex-wrap:wrap;font-size:.88rem}
+.foot .brand{color:var(--branco)}.foot .brand img{height:38px}
+.foot a{color:var(--gold-claro);font-weight:600;text-decoration:none}.foot a:hover{text-decoration:underline}
+.float-wa{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:60;width:56px;height:56px;border-radius:50%;background:var(--branco);border:1px solid var(--gold);display:grid;place-items:center;box-shadow:0 16px 36px rgba(30,2,8,.32);text-decoration:none;transition:transform .3s}
+.float-wa:hover{transform:translateY(-3px) scale(1.05)}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.scene{height:auto}.stage{position:relative;height:auto;min-height:0;padding:9rem 0 5rem}.js .reveal,.js .caption,.js .chip,.js .panel{opacity:1;transform:none}.caption,.chip,.panel,.act1,.db{position:relative;left:auto;right:auto;top:auto;bottom:auto;margin:2rem auto;width:min(560px,90vw)}.db{width:min(280px,60vw)}.cue,#dust,.ring,.glow{display:none}.marquee-track{animation:none;flex-wrap:wrap;width:auto}}
+</style>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+<header id="header">
+  <div class="wrap header-in">
+    <a class="brand" href="#top" aria-label="Doutora Branding USA, home">
+      <img src="assets/db-monogram.png" alt="" aria-hidden="true"/>
+      <span>Doutora Branding<small>USA</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="main" id="mainNav" aria-label="Main navigation">
+      <a href="#pain">The pain &amp; the remedy</a>
+      <a href="#services">Services</a>
+      <a href="#system">The system</a>
+      <a href="#founder">Meet Qaialla</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn-gold" href="https://wa.me/5551989646800?text=Hello%2C%20Qaialla!%20I%20have%20a%20service%20business%20in%20the%20United%20States%20and%20I%20want%20my%20free%20diagnosis%20with%20Doutora%20Branding%20USA." target="_blank" rel="noopener">Free diagnosis</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- CINEMATIC SCENE: from chaos to order, driven by scroll -->
+  <div class="scene" id="top">
+    <div class="stage" id="stage">
+      <div class="beam" aria-hidden="true"></div>
+      <div class="glow" aria-hidden="true"></div>
+      <div class="ring r1" aria-hidden="true"></div>
+      <div class="ring r2" aria-hidden="true"></div>
+      <canvas id="dust" aria-hidden="true"></canvas>
+      <div class="wash" id="wash" aria-hidden="true"></div>
+      <img class="db" id="db" src="assets/db-monogram.png" alt="Official gold DB monogram of Doutora Branding"/>
+
+      <div class="act1" id="act1">
+        <div class="rule" aria-hidden="true"></div>
+        <h1>Great work deserves to be <em>found, trusted and booked.</em></h1>
+        <p>Marketing built for the American customer, for Brazilian owned businesses in the United States, and now for American service companies too.</p>
+        <div class="ctas">
+          <a class="btn btn-gold" href="https://wa.me/5551989646800?text=Hello%2C%20Qaialla!%20I%20have%20a%20service%20business%20in%20the%20United%20States%20and%20I%20want%20my%20free%20diagnosis%20with%20Doutora%20Branding%20USA." target="_blank" rel="noopener">Get my free diagnosis</a>
+          <a class="btn btn-line" href="#pain">See the pain &amp; the remedy</a>
+        </div>
+      </div>
+
+      <div class="caption caption2" id="caption2">
+        <span class="num">01 · The pain</span>
+        <h2>The customer calls. You are <em>on the job site.</em></h2>
+        <p>She asks three companies for an estimate at the same time. Whoever answers first, books first. Your answer comes hours later, when the job already belongs to someone else.</p>
+      </div>
+
+      <div class="caption caption3" id="caption3">
+        <span class="num">02 · The remedy</span>
+        <h2>Now, the system <em>answers for you.</em></h2>
+        <p>Found on Google, trusted on Instagram, answered in minutes and followed up with care. You step in only where it matters: closing.</p>
+        <a class="btn btn-bordo" href="https://wa.me/5551989646800?text=Hello%2C%20Qaialla!%20I%20want%20the%20Doutora%20Branding%20USA%20system%20in%20my%20business." target="_blank" rel="noopener">Build this in my business</a>
+        <span class="note">Free diagnosis · no pressure, no obligation</span>
+      </div>
+
+      <div class="chip c1" data-chip data-rot="-4" data-x="10" data-y="9">Hi! Do you have availability this week?<small>10:02 AM · no reply yet</small></div>
+      <div class="chip c2 alert" data-chip data-rot="3" data-x="-12" data-y="13">Missed call<small>10:02 AM</small></div>
+      <div class="chip c3" data-chip data-rot="2" data-x="9" data-y="-8">How much for a deep cleaning?<small>10:15 AM · no reply yet</small></div>
+      <div class="chip c4 alert" data-chip data-rot="-3" data-x="-10" data-y="-11">Estimate request waiting<small>for 3 hours</small></div>
+
+      <div class="panel" id="panel" role="img" aria-label="System panel: customer answered in English, deep cleaning request in Orlando qualified and ready to close">
+        <div class="p-head"><b>Your business</b><span><i></i>online now</span></div>
+        <div class="p-chat">
+          <div class="bub in">Hi! I need a deep cleaning this week.</div>
+          <div class="bub out">Hello! Yes, we do. Which city, and how many bedrooms?</div>
+          <div class="bub in">Orlando. 3 bed, 2 bath. Thursday morning is perfect.</div>
+        </div>
+        <div class="label label-dark p-label">Qualified request</div>
+        <div class="p-rows">
+          <div><span class="ck">✓</span><span><b>Deep cleaning</b> · 3 bedrooms</span></div>
+          <div><span class="ck">✓</span><span><b>Orlando, FL</b> · Thursday, 9 AM</span></div>
+          <div><span class="ck">✓</span><span>Answered <b>in minutes</b>, in English</span></div>
+          <div><span class="ck">✓</span><span>Summary ready, <b>ready to close</b></span></div>
+        </div>
+      </div>
+
+      <div class="cue" id="cue" aria-hidden="true">Scroll<i></i></div>
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track" id="marqueeTrack">
+      <span>House cleaning<i>·</i></span><span>Construction &amp; remodeling<i>·</i></span><span>Beauty &amp; aesthetics<i>·</i></span><span>Websites<i>·</i></span><span>Google Business Profile<i>·</i></span><span>Instagram management<i>·</i></span><span>Paid traffic<i>·</i></span><span>AI agents installed<i>·</i></span>
+    </div>
+  </div>
+
+
+  <!-- SMS SCENE: clients appear and text in as you scroll -->
+  <div class="sms-scene" id="smsScene" aria-label="Scroll story: customers texting your business and getting answered">
+    <div class="sms-stage" id="smsStage">
+      <div class="sms-orbit" aria-hidden="true"></div>
+      <div class="sms-copy">
+        <article class="sms-act" data-sms-act>
+          <span class="num">01 · They are searching</span>
+          <h2>Right now, a customer is <em>typing your name.</em></h2>
+          <p>Or your competitor’s. She found three companies on Google, compared reviews and photos, and chose the one that looked safest. Keep scrolling and watch what happens next.</p>
+        </article>
+        <article class="sms-act" data-sms-act>
+          <span class="num">02 · The message lands</span>
+          <h2>“Hi, do you have <em>availability?”</em></h2>
+          <p>House cleaning, a remodel estimate, a beauty appointment. The request arrives while you are working, driving or with a client. This is where most jobs are quietly lost.</p>
+        </article>
+        <article class="sms-act" data-sms-act>
+          <span class="num">03 · The remedy answers</span>
+          <h2>Answered in minutes, <em>in English.</em></h2>
+          <p>Your AI agent, delivered and installed by Doutora Branding, greets, asks the right questions and qualifies city, scope and timeline. You approve what represents your brand.</p>
+        </article>
+        <article class="sms-act" data-sms-act>
+          <span class="num">04 · Ready to close</span>
+          <h2>You step in only <em>to close.</em></h2>
+          <p>No cold leads buried in notebooks. A clean summary, a warm customer and a booked estimate. That is the system we build around your segment and your city.</p>
+        </article>
+      </div>
+      <div class="sms-progress" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+      <div class="lead-toast toast1" data-toast><b>New estimate request</b><small>Google · just now</small></div>
+      <div class="lead-toast toast2" data-toast><b>Instagram message</b><small>“Do you serve my area?”</small></div>
+      <div class="lead-toast toast3" data-toast><b>Lead qualified</b><small>City, scope and timeline confirmed</small></div>
+      <div class="lead-toast toast4" data-toast><b>Follow up sent</b><small>Warm estimate kept warm</small></div>
+
+      <div class="phone-wrap" id="phoneWrap">
+        <div class="phone" role="img" aria-label="Phone showing customers texting a service business and receiving fast qualified replies">
+          <div class="phone-screen">
+            <div class="phone-top"><img src="assets/db-monogram.png" alt=""/><div><b>Your business</b><small>Google · Instagram · Website</small></div><span class="live">LIVE</span></div>
+            <div class="sms-feed" id="smsFeed">
+              <div class="sms system" data-sms>New customer found you on Google</div>
+              <div class="sms in" data-sms>Hi! Do you have availability for a deep cleaning this week?<small>Sarah · Orlando, FL</small></div>
+              <div class="typing" data-typing aria-hidden="true"><i></i><i></i><i></i></div>
+              <div class="sms out" data-sms>Hello, Sarah! Yes, we do. How many bedrooms and bathrooms?<small>Answered in minutes</small></div>
+              <div class="sms in" data-sms>3 bed, 2 bath. Thursday morning would be perfect.<small>Sarah · Orlando, FL</small></div>
+              <div class="sms out" data-sms>Perfect. I saved Thursday morning for you and sent the details to confirm.<small>Qualified and organized</small></div>
+              <div class="sms in" data-sms>Hi, can I get an estimate for a bathroom remodel?<small>Michael · Tampa, FL</small></div>
+              <div class="sms in" data-sms>Do you have any opening for lashes this Friday?<small>Emily · Miami, FL</small></div>
+              <div class="sms system" data-sms>Summary ready · ready to close</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PAIN -> REMEDY BY SEGMENT -->
+  <section class="white" id="pain">
+    <div class="wrap">
+      <span class="label label-dark reveal">The pain, then the remedy</span>
+      <h2 class="title reveal">You do not have a quality problem.<br/>You have a <em>visibility and follow up</em> problem.</h2>
+      <p class="lead reveal">The American customer searches on Google, checks reviews, looks at Instagram, compares two or three companies and messages the one that feels safest and answers first. Here is exactly where it hurts in your segment, and exactly what we build to fix it.</p>
+
+      <div class="stats reveal">
+        <div class="stat"><b><span data-count="3">0</span></b><span>core segments we specialize in</span></div>
+        <div class="stat"><b><span data-count="5">0</span><em>+</em></b><span>services in one complete system</span></div>
+        <div class="stat"><b><span data-count="4">0</span></b><span>moves from invisible to booked</span></div>
+        <div class="stat"><b><span data-count="1">0</span></b><span>team for presence, demand and follow up</span></div>
+      </div>
+
+      <article class="seg">
+        <div class="seg-head reveal"><span class="n">01</span><h3>House cleaning</h3></div>
+        <div class="seg-grid">
+          <div class="pr pain-card reveal" data-tilt>
+            <span class="tag">The pain</span>
+            <h4>You clean all day, and the American customer does not even know you exist.</h4>
+            <p>Referrals are wonderful, until the month they do not come. Meanwhile, a homeowner nearby searches “house cleaning near me”, finds your competitor first, sees reviews and photos, and books her instead.</p>
+            <ul>
+              <li><span class="x">✕</span>Invisible on Google in the neighborhoods you serve</li>
+              <li><span class="x">✕</span>Messages answered hours later, after the job is gone</li>
+              <li><span class="x">✕</span>Instagram with no before and after, no proof, no trust</li>
+            </ul>
+          </div>
+          <div class="pr remedy-card reveal d1" data-tilt>
+            <span class="tag">The remedy</span>
+            <h4>Be the first name she finds, and the safest one she messages.</h4>
+            <p>We build your Google Business Profile to rank nearby, a website that turns visits into estimate requests, Instagram proof that sells trust, and AI agents installed to answer and qualify in minutes, even while you are cleaning.</p>
+            <ul>
+              <li><span class="ck">✓</span>Google presence organized by service area</li>
+              <li><span class="ck">✓</span>Fast, qualified answers in English</li>
+              <li><span class="ck">✓</span>Recurring clients protected with organized follow up</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="seg">
+        <div class="seg-head reveal"><span class="n">02</span><h3>Construction &amp; remodeling</h3></div>
+        <div class="seg-grid">
+          <div class="pr pain-card reveal" data-tilt>
+            <span class="tag">The pain</span>
+            <h4>Big jobs are decided before you ever hear about them.</h4>
+            <p>A homeowner planning a kitchen or bathroom remodel compares portfolios, reviews and websites for days. If your company looks small online, you are not even invited to estimate, no matter how good your crew is.</p>
+            <ul>
+              <li><span class="x">✕</span>No portfolio that proves the size of your work</li>
+              <li><span class="x">✕</span>Estimate requests lost in calls, texts and notebooks</li>
+              <li><span class="x">✕</span>Competing on price because your brand does not sell value</li>
+            </ul>
+          </div>
+          <div class="pr remedy-card reveal d1" data-tilt>
+            <span class="tag">The remedy</span>
+            <h4>Look like the company that deserves the big contract.</h4>
+            <p>A premium website with your projects, Google reviews working for you, Instagram showing process and finished work, paid traffic in the right neighborhoods, and AI agents qualifying every request by city, scope and timeline.</p>
+            <ul>
+              <li><span class="ck">✓</span>Portfolio and proof presented like a premium brand</li>
+              <li><span class="ck">✓</span>Every lead qualified before it reaches you</li>
+              <li><span class="ck">✓</span>Follow up that keeps warm estimates from going cold</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="seg">
+        <div class="seg-head reveal"><span class="n">03</span><h3>Beauty &amp; aesthetics</h3></div>
+        <div class="seg-grid">
+          <div class="pr pain-card reveal" data-tilt>
+            <span class="tag">The pain</span>
+            <h4>Your talent is booked by whoever posts prettier, not better.</h4>
+            <p>In beauty, the customer buys with her eyes first. If your Instagram does not show transformation, hygiene, process and personality, she books the studio down the street, even if your hands are better.</p>
+            <ul>
+              <li><span class="x">✕</span>Feed without transformation proof or clear services</li>
+              <li><span class="x">✕</span>Empty agenda on weekdays, chaos on weekends</li>
+              <li><span class="x">✕</span>No rebooking system, clients simply disappear</li>
+            </ul>
+          </div>
+          <div class="pr remedy-card reveal d1" data-tilt>
+            <span class="tag">The remedy</span>
+            <h4>Turn your feed into a booking machine with a premium face.</h4>
+            <p>Instagram managed around proof and desire, Google presence for “near me” searches, a website with services and booking path, campaigns to fill slow days, and AI agents reminding, rebooking and answering while you are with a client.</p>
+            <ul>
+              <li><span class="ck">✓</span>Before and after content that sells trust</li>
+              <li><span class="ck">✓</span>Agenda filled with intention, not luck</li>
+              <li><span class="ck">✓</span>Clients brought back before they forget you</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <p class="human reveal">Other service segments are welcome. If your customer searches, compares and messages before hiring, this system was built for you.</p>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="creme" id="services">
+    <div class="wrap">
+      <span class="label label-dark reveal">What we do</span>
+      <h2 class="title reveal">One team for your presence,<br/>your demand and your <em>follow up.</em></h2>
+      <p class="lead reveal">No disconnected freelancers, no generic templates. We specialize in how the American customer searches, compares, trusts and decides, and we build the complete path from the first search to the booked estimate.</p>
+      <div class="grid">
+        <article class="card reveal" data-tilt><p class="n">01</p><h3>Website creation</h3><p>A fast, elegant website built to turn visitors into estimate requests, with your services, service area, proof, reviews and one clear call to action.</p></article>
+        <article class="card reveal d1" data-tilt><p class="n">02</p><h3>Google Business Profile</h3><p>Your Google presence organized to be found nearby: categories, services, photos, reviews strategy and posts that keep your profile alive and trustworthy.</p></article>
+        <article class="card reveal d2" data-tilt><p class="n">03</p><h3>Instagram management</h3><p>Content that shows proof, process and personality. Before and after, behind the scenes and offers presented the way American customers actually decide.</p></article>
+        <article class="card reveal" data-tilt><p class="n">04</p><h3>Paid traffic</h3><p>Campaigns focused on estimate requests in your service area, measured by conversations started, not by vanity likes.</p></article>
+        <article class="card reveal d1" data-tilt><p class="n">05</p><h3>AI agents, delivered and installed</h3><p>We deliver and install AI agents for your business: answering, qualifying, organizing follow up and preparing proposals, with human approval where it matters.</p></article>
+        <article class="card reveal d2" data-tilt><p class="n">06</p><h3>Brand and positioning</h3><p>A premium, coherent identity across Google, Instagram and your website, so your company looks as good as the work you deliver.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SYSTEM -->
+  <section class="white" id="system">
+    <div class="wrap">
+      <span class="label label-dark reveal">How it works</span>
+      <h2 class="title reveal">From invisible to booked,<br/>in <em>four moves.</em></h2>
+      <p class="lead reveal">A clear system, built around your segment and your city. You keep doing the work you are great at. We build and run the machine that brings the next customer.</p>
+      <div class="moves">
+        <article class="move reveal"><span class="n">01</span><h3>Diagnosis</h3><p>We review your Google, Instagram, website and competitors in your area and show you exactly where customers are leaking.</p></article>
+        <article class="move reveal"><span class="n">02</span><h3>Foundation</h3><p>Website, Google Business Profile and Instagram aligned with one message, one offer and one next step: request an estimate.</p></article>
+        <article class="move reveal"><span class="n">03</span><h3>Demand</h3><p>Content and paid traffic that put your proof in front of the right neighborhoods, at the moment they are ready to hire.</p></article>
+        <article class="move reveal"><span class="n">04</span><h3>Follow up</h3><p>AI agents installed to answer fast, qualify, remind and organize, so fewer leads go cold and more estimates get booked.</p></article>
+      </div>
+      <p class="human reveal">Human direction always. The system answers and organizes. Who negotiates, promises and closes is still you.</p>
+      <div class="niches reveal">
+        <span class="label label-dark">Who we serve</span>
+        <p>House cleaning <i>·</i> Construction &amp; remodeling <i>·</i> Beauty &amp; aesthetics</p>
+        <p class="obs">Built first for Brazilian owned companies serving American customers, and now working with American service businesses too. Other segments welcome.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOUNDER -->
+  <section class="founder" id="founder">
+    <div class="wrap founder-grid">
+      <figure class="portrait reveal">
+        <img src="assets/qaialla-pereira.jpg" alt="Qaialla Pereira, founder of Doutora Branding, wearing a gray blazer and pearl necklace" loading="lazy"/>
+        <figcaption><b>Qaialla Pereira</b><span>Founder · Doutora Branding</span></figcaption>
+      </figure>
+      <div>
+        <span class="label label-gold reveal">Meet the founder</span>
+        <h2 class="reveal">Behind the system,<br/>a woman who understands <em>people.</em></h2>
+        <p class="bio reveal">I am <strong>Qaialla Pereira</strong>, a Brazilian brand and marketing professional living between Canela and Gramado, in southern Brazil, and the founder of <strong>Doutora Branding</strong>. I am a mother of two, a writer, a psychoanalyst and therapist, a real estate broker, and a specialist in brand management, advertising and communication, with experience in sales and digital marketing.</p>
+        <p class="bio reveal">That mix is exactly why this agency exists. I know how people decide, what makes them trust, and what makes them choose one business over another. I built Doutora Branding first for <strong>Brazilian service providers in the United States</strong> who do excellent work and still stay invisible to the American customer. Today, we also work with <strong>American service companies</strong> that want a premium presence and a faster, more human follow up.</p>
+        <p class="bio reveal">House cleaning, construction, beauty and aesthetics are where we go deepest, because we study how the American customer searches, compares reviews, asks for an estimate and decides who feels safe to hire. Other service segments are welcome.</p>
+        <ul class="founder-tags reveal" aria-label="Qaialla Pereira background">
+          <li>Brand management</li>
+          <li>Advertising &amp; communication</li>
+          <li>Digital marketing</li>
+          <li>Sales experience</li>
+          <li>Writer</li>
+          <li>Psychoanalyst &amp; therapist</li>
+          <li>Real estate broker</li>
+        </ul>
+        <blockquote class="founder-quote reveal">“You are a brand, and the world needs to know you. My job is to make the right customer find you, trust you and ask for the estimate.”<span>Qaialla Pereira · Doutora Branding</span></blockquote>
+        <a class="btn btn-gold reveal" href="https://wa.me/5551989646800?text=Hello%2C%20Qaialla!%20I%20saw%20your%20page%20and%20I%20want%20my%20free%20diagnosis%20with%20Doutora%20Branding%20USA." target="_blank" rel="noopener">Talk to Qaialla</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFER -->
+  <section class="offer">
+    <div class="wrap">
+      <img class="logo reveal" src="assets/db-monogram.png" alt="Official DB monogram of Doutora Branding"/>
+      <span class="label label-gold reveal">The Doutora Branding USA system</span>
+      <h2 class="reveal">Everything your service business needs<br/>to be <em>chosen</em>, in one place.</h2>
+      <p class="cap reveal">A brand that looks premium, a presence that gets found and a follow up that does not sleep. Start with a free diagnosis and see, in plain language, what is costing you estimates today.</p>
+      <ul class="includes">
+        <li class="reveal"><span class="ck">✓</span>Website built for estimate requests</li>
+        <li class="reveal"><span class="ck">✓</span>Google Business Profile optimized</li>
+        <li class="reveal"><span class="ck">✓</span>Instagram managed with proof based content</li>
+        <li class="reveal"><span class="ck">✓</span>Paid traffic focused on your service area</li>
+        <li class="reveal"><span class="ck">✓</span>AI agents delivered and installed for you</li>
+        <li class="reveal"><span class="ck">✓</span>Human approval on what represents your brand</li>
+      </ul>
+      <p class="fine reveal">No honest agency can guarantee a specific number of jobs, and we do not promise that. What we build is a complete, measurable system: be found, look trustworthy, answer fast and follow up.</p>
+      <a class="btn btn-gold reveal" href="https://wa.me/5551989646800?text=Hello%2C%20Qaialla!%20I%20want%20my%20free%20diagnosis%20with%20Doutora%20Branding%20USA." target="_blank" rel="noopener">Start with a free diagnosis</a>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="creme" id="faq">
+    <div class="wrap">
+      <span class="label label-dark reveal">Questions</span>
+      <h2 class="title reveal">Before you ask,<br/>here is the <em>honest answer.</em></h2>
+      <div class="faq">
+        <details><summary>Who is this for?</summary><div class="faq-body"><p>Brazilian owned service businesses in the United States and American service companies, especially house cleaning, construction, remodeling, beauty and aesthetics. Other service segments are welcome.</p></div></details>
+        <details><summary>Do I need to speak perfect English?</summary><div class="faq-body"><p>No. That is part of our specialty. We build your presence for the American customer while working with you in the language you are comfortable with.</p></div></details>
+        <details><summary>What are the AI agents?</summary><div class="faq-body"><p>Assistants we deliver and install for your business to help answer, qualify and follow up with leads and organize proposals. Important messages stay under human approval.</p></div></details>
+        <details><summary>Do you guarantee results?</summary><div class="faq-body"><p>No honest agency can guarantee a specific number of jobs. What we guarantee is a complete, measurable system: be found, look trustworthy, answer fast and follow up, with clear reporting on what is working.</p></div></details>
+        <details><summary>How do we start?</summary><div class="faq-body"><p>With a free diagnosis of your Google, Instagram and website. You see exactly where customers are leaking before deciding anything. No pressure and no obligation.</p></div></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL -->
+  <section class="final">
+    <div class="wrap">
+      <img class="logo reveal" src="assets/db-seal.png" alt="Official seal of Doutora Branding"/>
+      <span class="label label-gold reveal">Your next customer is searching right now</span>
+      <h2 class="reveal">Make sure they find you first,<br/><em>and trust what they find.</em></h2>
+      <p class="reveal">Book your free diagnosis and see what we would build first for your business.</p>
+      <a class="btn btn-gold reveal" href="https://wa.me/5551989646800?text=Hello%2C%20Qaialla!%20I%20want%20my%20free%20diagnosis%20with%20Doutora%20Branding%20USA." target="_blank" rel="noopener">Book my free diagnosis</a>
+      <a class="phone reveal" href="https://wa.me/5551989646800" target="_blank" rel="noopener">WhatsApp · +55 51 98964-6800</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="#top" aria-label="Doutora Branding USA, back to top">
+      <img src="assets/db-monogram.png" alt="" aria-hidden="true"/>
+      <span>Doutora Branding<small>USA</small></span>
+    </a>
+    <span>Qaialla Pereira · Doutora Branding<br/>Brand, marketing and technology for service businesses in the United States</span>
+    <span>Websites · Google Business Profile · Instagram<br/>Paid traffic · AI agents installed</span>
+    <span>© 2026 Doutora Branding.<br/>All rights reserved.</span>
+  </div>
+</footer>
+
+<a class="float-wa" href="https://wa.me/5551989646800?text=Hello%2C%20Qaialla!%20I%20came%20from%20the%20Doutora%20Branding%20USA%20page%20and%20I%20want%20my%20free%20diagnosis." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg width="27" height="27" viewBox="0 0 24 24" fill="#4A0812" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+</a>
+
+<script>
+(function(){
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var header = document.getElementById('header');
+  var scene = document.getElementById('top');
+  var progress = document.getElementById('progress');
+
+  var btn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  btn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if (e.target.tagName === 'A') { nav.classList.remove('open'); btn.setAttribute('aria-expanded','false'); }
+  });
+
+  /* marquee: duplicate for seamless loop */
+  var track = document.getElementById('marqueeTrack');
+  track.innerHTML += track.innerHTML;
+
+  /* gold dust particles */
+  var canvas = document.getElementById('dust');
+  var ctx = canvas.getContext('2d');
+  var particles = [], W = 0, H = 0, mouseX = .5, mouseY = .5;
+  function sizeCanvas(){
+    var stage = document.getElementById('stage');
+    W = canvas.width = stage.clientWidth;
+    H = canvas.height = stage.clientHeight;
+  }
+  function makeParticles(){
+    var count = Math.min(90, Math.floor(W / 16));
+    particles = [];
+    for (var i = 0; i < count; i++) particles.push({
+      x: Math.random()*W, y: Math.random()*H,
+      r: Math.random()*1.9 + .4, s: Math.random()*.35 + .08,
+      drift: Math.random()*Math.PI*2, depth: Math.random()*.8 + .2
+    });
+  }
+  function drawDust(t){
+    ctx.clearRect(0,0,W,H);
+    for (var i = 0; i < particles.length; i++){
+      var p = particles[i];
+      p.y -= p.s; p.drift += .004;
+      if (p.y < -4){ p.y = H + 4; p.x = Math.random()*W; }
+      var px = p.x + Math.sin(p.drift)*14 + (mouseX-.5)*26*p.depth;
+      var py = p.y + (mouseY-.5)*18*p.depth;
+      var tw = .35 + .65*Math.abs(Math.sin(t*.001 + p.drift*3));
+      ctx.beginPath(); ctx.arc(px, py, p.r, 0, Math.PI*2);
+      ctx.fillStyle = 'rgba(232,201,145,' + (0.55*tw*p.depth) + ')'; ctx.fill();
+    }
+  }
+  if (!reduced){
+    sizeCanvas(); makeParticles();
+    window.addEventListener('resize', function(){ sizeCanvas(); makeParticles(); });
+    window.addEventListener('mousemove', function(e){
+      mouseX = e.clientX / window.innerWidth;
+      mouseY = e.clientY / window.innerHeight;
+    }, { passive:true });
+  }
+
+  /* cinematic scene, same scroll mechanics as the Portuguese page */
+  var db = document.getElementById('db');
+  var act1 = document.getElementById('act1');
+  var cue = document.getElementById('cue');
+  var caption2 = document.getElementById('caption2');
+  var caption3 = document.getElementById('caption3');
+  var panel = document.getElementById('panel');
+  var wash = document.getElementById('wash');
+  var beam = document.querySelector('.beam');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('[data-chip]'));
+  var panelItems = Array.prototype.slice.call(panel.querySelectorAll('.bub, .p-label, .p-rows div'));
+
+  function clamp(v){ return Math.min(1, Math.max(0, v)); }
+  function seg(p, a, b){ var t = clamp((p-a)/(b-a)); return t*t*(3-2*t); }
+
+  function apply(p){
+    var mobile = window.innerWidth <= 860;
+    var tDb = seg(p, .02, .30);
+    var dbX = mobile ? 0 : tDb*24, dbY = mobile ? -tDb*17 : -tDb*5;
+    var parX = reduced ? 0 : (mouseX-.5)*14, parY = reduced ? 0 : (mouseY-.5)*10;
+    db.style.transform = 'translate(calc(-50% + ' + dbX + 'vw + ' + parX + 'px), calc(-50% + ' + dbY + 'vh + ' + parY + 'px)) scale(' + (1 - tDb*.44) + ')';
+    db.style.opacity = 1 - tDb*.84;
+
+    var tAct = seg(p, .10, .24);
+    act1.style.opacity = 1 - tAct;
+    act1.style.transform = 'translate(-50%, ' + (-tAct*44) + 'px)';
+    act1.style.pointerEvents = tAct > .5 ? 'none' : 'auto';
+    act1.style.visibility = tAct >= 1 ? 'hidden' : 'visible';
+    cue.style.opacity = 1 - seg(p, 0, .08);
+
+    chips.forEach(function(chip, i){
+      var tIn = seg(p, .26 + i*.03, .40 + i*.03);
+      var tConv = seg(p, .52, .66);
+      var x = parseFloat(chip.getAttribute('data-x'))*tConv;
+      var y = parseFloat(chip.getAttribute('data-y'))*tConv;
+      var rot = parseFloat(chip.getAttribute('data-rot'))*(1-tConv);
+      chip.style.opacity = tIn*(1-tConv);
+      chip.style.transform = 'translate(' + x + 'vw,' + y + 'vh) translateY(' + ((1-tIn)*34) + 'px) rotate(' + rot + 'deg) scale(' + (1-tConv*.22) + ')';
+    });
+
+    var tC2in = seg(p, .30, .43), tC2out = seg(p, .56, .66);
+    caption2.style.opacity = tC2in*(1-tC2out);
+    caption2.style.transform = 'translateY(calc(var(--baseY) + ' + ((1-tC2in)*38 - tC2out*30) + 'px))';
+    caption2.style.visibility = (tC2in <= 0 || tC2out >= 1) ? 'hidden' : 'visible';
+
+    var tPanel = seg(p, .54, .70);
+    panel.style.opacity = tPanel;
+    panel.style.transform = 'translateY(calc(var(--baseY) + ' + ((1-tPanel)*64) + 'px)) scale(' + (.97 + tPanel*.03) + ')';
+    panelItems.forEach(function(item, i){
+      var t = seg(p, .60 + i*.028, .70 + i*.028);
+      item.style.opacity = t;
+      item.style.transform = 'translateY(' + ((1-t)*14) + 'px)';
+    });
+
+    var tWash = seg(p, .68, .88);
+    wash.style.opacity = tWash;
+    beam.style.opacity = 1 - tWash;
+    canvas.style.opacity = 1 - tWash*.85;
+
+    var tC3 = seg(p, .72, .86);
+    caption3.style.opacity = tC3;
+    caption3.style.transform = 'translateY(calc(var(--baseY) + ' + ((1-tC3)*38) + 'px))';
+    caption3.style.pointerEvents = tC3 > .6 ? 'auto' : 'none';
+    caption3.style.visibility = tC3 <= 0 ? 'hidden' : 'visible';
+
+    var pastScene = window.scrollY > scene.offsetTop + scene.offsetHeight - 110;
+    header.classList.toggle('on-light', tWash > .55 || pastScene);
+
+    var doc = document.documentElement;
+    var total = doc.scrollHeight - window.innerHeight;
+    progress.style.width = (total > 0 ? (window.scrollY/total)*100 : 0) + '%';
+  }
+
+  function targetProgress(){
+    var total = scene.offsetHeight - window.innerHeight;
+    if (total <= 0) return 1;
+    return clamp((window.scrollY - scene.offsetTop)/total);
+  }
+
+  if (reduced){
+    apply(1);
+    window.addEventListener('scroll', function(){
+      var pastScene = window.scrollY > scene.offsetTop + scene.offsetHeight - 110;
+      header.classList.toggle('on-light', pastScene);
+    }, { passive:true });
+  } else {
+    var current = targetProgress();
+    apply(current);
+    (function loop(t){
+      var target = targetProgress();
+      current += (target-current)*.085;
+      if (Math.abs(target-current) < .0004) current = target;
+      apply(current);
+      drawDust(t || 0);
+      requestAnimationFrame(loop);
+    })(0);
+  }
+
+
+  /* SMS scroll scene: crossfading acts, texts and toasts driven by scroll */
+  var smsScene = document.getElementById('smsScene');
+  var smsActs = Array.prototype.slice.call(document.querySelectorAll('[data-sms-act]'));
+  var smsItems = Array.prototype.slice.call(document.querySelectorAll('[data-sms]'));
+  var smsToasts = Array.prototype.slice.call(document.querySelectorAll('[data-toast]'));
+  var smsBars = Array.prototype.slice.call(document.querySelectorAll('.sms-progress i'));
+  var typing = document.querySelector('[data-typing]');
+  var phoneWrap = document.getElementById('phoneWrap');
+  function smsProgress(){
+    var total = smsScene.offsetHeight - window.innerHeight;
+    return total <= 0 ? 1 : clamp((window.scrollY - smsScene.offsetTop)/total);
+  }
+  function applySms(p){
+    var mobile = window.innerWidth <= 900;
+    smsActs.forEach(function(act,i){
+      var start=i*.25, local=clamp((p-start)/.25);
+      var fadeIn = i===0 ? 1 : seg(p,start,start+.055);
+      var fadeOut = i===smsActs.length-1 ? 0 : seg(p,start+.19,start+.25);
+      var op=fadeIn*(1-fadeOut);
+      act.style.opacity=op;
+      act.style.visibility=op<=.01?'hidden':'visible';
+      act.style.transform='translateY('+((1-fadeIn)*46-fadeOut*42)+'px)';
+      act.style.pointerEvents=op>.6?'auto':'none';
+      if(smsBars[i]) smsBars[i].style.setProperty('--fill', i<Math.floor(p*4)?1:(i===Math.floor(p*4)?local:0));
+    });
+    smsItems.forEach(function(item,i){
+      var a=.08+i*.085, t=seg(p,a,a+.07);
+      item.style.opacity=t;
+      item.style.transform='translateY('+((1-t)*24)+'px) scale('+(.96+t*.04)+')';
+    });
+    if(typing){
+      var tt=seg(p,.30,.36)*(1-seg(p,.40,.46));
+      typing.style.opacity=tt;
+      typing.style.transform='translateY('+((1-tt)*14)+'px)';
+    }
+    smsToasts.forEach(function(toast,i){
+      var a=.16+i*.19, t=seg(p,a,a+.08)*(1-seg(p,a+.15,a+.22));
+      toast.style.opacity=t;
+      toast.style.transform='translateY('+((1-t)*28)+'px) rotate(var(--rot,-2deg)) scale('+(.94+t*.06)+')';
+    });
+    var drift=(p-.5)*(mobile?10:26);
+    var par = reduced?0:(mouseX-.5)*16;
+    phoneWrap.style.transform = mobile ? 'translateX(calc(50% + '+par+'px)) translateY('+drift+'px)' : 'translateY(calc(-50% + '+drift+'px)) translateX('+par+'px)';
+  }
+  if(reduced){ applySms(1); }
+  else{
+    var smsCurrent=smsProgress(); applySms(smsCurrent);
+    (function smsLoop(){
+      var target=smsProgress();
+      smsCurrent+=(target-smsCurrent)*.09;
+      if(Math.abs(target-smsCurrent)<.0004) smsCurrent=target;
+      applySms(smsCurrent);
+      requestAnimationFrame(smsLoop);
+    })();
+  }
+
+  /* reveal on scroll + counters */
+  function runCounter(el){
+    var end = parseInt(el.getAttribute('data-count'), 10), start = null;
+    if (reduced){ el.textContent = end; return; }
+    function step(ts){
+      if (!start) start = ts;
+      var k = Math.min(1, (ts-start)/1400);
+      el.textContent = Math.round(end*(1-Math.pow(1-k,3)));
+      if (k < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  var reveals = document.querySelectorAll('.reveal');
+  if (reduced || !('IntersectionObserver' in window)){
+    reveals.forEach(function(el){ el.classList.add('in'); });
+    document.querySelectorAll('[data-count]').forEach(runCounter);
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting){
+          entry.target.classList.add('in');
+          entry.target.querySelectorAll('[data-count]').forEach(runCounter);
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold:.14, rootMargin:'0px 0px -6% 0px' });
+    reveals.forEach(function(el){ io.observe(el); });
+  }
+
+  /* 3D tilt + gold spotlight on cards */
+  if (!reduced && window.matchMedia('(hover:hover)').matches){
+    document.querySelectorAll('[data-tilt]').forEach(function(card){
+      card.addEventListener('mousemove', function(e){
+        var r = card.getBoundingClientRect();
+        var x = (e.clientX-r.left)/r.width, y = (e.clientY-r.top)/r.height;
+        card.style.setProperty('--mx', (x*100)+'%');
+        card.style.setProperty('--my', (y*100)+'%');
+        card.style.transform = 'perspective(900px) rotateX(' + ((.5-y)*7) + 'deg) rotateY(' + ((x-.5)*9) + 'deg) translateY(-4px)';
+      });
+      card.addEventListener('mouseleave', function(){ card.style.transform = ''; });
+    });
+  }
+
+  /* animated FAQ */
+  document.querySelectorAll('.faq details').forEach(function(d){
+    var summary = d.querySelector('summary'), body = d.querySelector('.faq-body');
+    summary.addEventListener('click', function(e){
+      if (reduced) return;
+      e.preventDefault();
+      if (d.open){
+        body.style.height = body.scrollHeight + 'px';
+        requestAnimationFrame(function(){ body.style.height = '0px'; });
+        setTimeout(function(){ d.open = false; body.style.height = ''; }, 460);
+      } else {
+        d.open = true;
+        body.style.height = '0px';
+        requestAnimationFrame(function(){ body.style.height = body.scrollHeight + 'px'; });
+        setTimeout(function(){ body.style.height = ''; }, 480);
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
