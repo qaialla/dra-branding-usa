@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://qaialla.github.io/dra-branding-usa/sitemap.xml
